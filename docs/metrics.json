@@ -1,0 +1,105 @@
+{
+  "baseline": {
+    "policy": "fifo",
+    "fairness_index": 0.6706,
+    "throughput_tok_per_s": 793.0,
+    "obs_end_ms": 60000.0,
+    "mean_queue_len": 62.4,
+    "tenants": {
+      "heavy": {
+        "label": "batch tenant, long generations",
+        "weight": 1.0,
+        "arrived": 134,
+        "admitted": 96,
+        "completed": 92,
+        "starved": 38,
+        "slot_time_share": 0.651,
+        "target_share": 0.3333,
+        "p50_wait_ms": 6439.7,
+        "p95_wait_ms": 13280.1,
+        "p99_wait_ms": 14344.8
+      },
+      "medium": {
+        "label": "mixed tenant, medium generations",
+        "weight": 1.0,
+        "arrived": 165,
+        "admitted": 112,
+        "completed": 109,
+        "starved": 53,
+        "slot_time_share": 0.253,
+        "target_share": 0.3333,
+        "p50_wait_ms": 6968.9,
+        "p95_wait_ms": 13568.5,
+        "p99_wait_ms": 14374.8
+      },
+      "interactive": {
+        "label": "interactive tenant, short latency-sensitive replies",
+        "weight": 1.0,
+        "arrived": 247,
+        "admitted": 192,
+        "completed": 191,
+        "starved": 55,
+        "slot_time_share": 0.096,
+        "target_share": 0.3333,
+        "p50_wait_ms": 7323.8,
+        "p95_wait_ms": 12824.7,
+        "p99_wait_ms": 14285.9
+      }
+    }
+  },
+  "fairdecode": {
+    "policy": "drr",
+    "fairness_index": 0.7958,
+    "throughput_tok_per_s": 793.0,
+    "obs_end_ms": 60000.0,
+    "mean_queue_len": 26.6,
+    "tenants": {
+      "heavy": {
+        "label": "batch tenant, long generations",
+        "weight": 1.0,
+        "arrived": 134,
+        "admitted": 79,
+        "completed": 75,
+        "starved": 55,
+        "slot_time_share": 0.5358,
+        "target_share": 0.3333,
+        "p50_wait_ms": 10811.2,
+        "p95_wait_ms": 18791.9,
+        "p99_wait_ms": 20032.7
+      },
+      "medium": {
+        "label": "mixed tenant, medium generations",
+        "weight": 1.0,
+        "arrived": 165,
+        "admitted": 155,
+        "completed": 151,
+        "starved": 10,
+        "slot_time_share": 0.3417,
+        "target_share": 0.3333,
+        "p50_wait_ms": 1161.0,
+        "p95_wait_ms": 2298.3,
+        "p99_wait_ms": 2593.6
+      },
+      "interactive": {
+        "label": "interactive tenant, short latency-sensitive replies",
+        "weight": 1.0,
+        "arrived": 247,
+        "admitted": 246,
+        "completed": 246,
+        "starved": 1,
+        "slot_time_share": 0.1225,
+        "target_share": 0.3333,
+        "p50_wait_ms": 187.3,
+        "p95_wait_ms": 800.1,
+        "p99_wait_ms": 1094.1
+      }
+    }
+  },
+  "config": {
+    "max_batch": 8,
+    "step_time_ms": 10.0,
+    "obs_ms": 60000.0,
+    "seed": 7,
+    "drr_quantum": 64.0
+  }
+}
